@@ -1,0 +1,10 @@
+.serena/
+*.log
+.env
+.env.*
+*.pem
+*.key
+out/
+output/
+dist/
+.DS_Store
